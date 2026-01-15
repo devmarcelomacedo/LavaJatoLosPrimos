@@ -1,0 +1,16 @@
+{
+  "name": "Lava Jato Los Primos",
+  "short_name": "Los Primos",
+  "description": "Sistema de Gestão Los Primos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f111a",
+  "theme_color": "#e91e63",
+  "icons": [
+    {
+      "src": "img logo.png",
+      "sizes": "1024x1024",
+      "type": "img/png"
+    }
+  ]
+}
